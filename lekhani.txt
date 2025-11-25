@@ -1,0 +1,18 @@
+<!doctype .html>
+<head>
+this is contat from
+</head>
+<title> contact from</title>
+<body>
+<form method="POST">
+Enter contact name<input type="text" name="contact name"><br>
+Enter contact number<intput type="number" number="contact number"><br>
+Enter the location<input type="text" location="states">
+
+</form>
+</body>
+</html>
+
+
+  
+ 
